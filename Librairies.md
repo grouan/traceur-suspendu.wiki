@@ -6,7 +6,7 @@ Pour que le Firmware fonctionne, il faut au préalable installer les librairies 
 ## // Arduino
 
 ### Quelles librairies
-Pas de question à se poser : toutes les librairies sont incluses dans l'archive. Pour mémoire, en voici le détail :
+Pas de question à se poser : toutes les librairies sont incluses dans l'archive des sources ⬆️ . Pour mémoire, en voici le détail :
 * AccelStepper
 * Adafruit_MotorShield
 * AFMotor
