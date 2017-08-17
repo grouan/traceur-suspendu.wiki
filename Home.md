@@ -3,7 +3,7 @@
 ### Le traceur suspendu est avant tout un projet artistique
 Il vise à co-créer un outil permettant d'explorer l'infini richesse du **design graphique** (lettrage, typographie, conception géométrique...), des **créations visuelles dans la ville** (Street Art, graffitis, arts urbains, design publicitaire...), de **l'art éphémère**, de **l'art interactif**, de **l'art automatisé**... et probablement de l'acte même de création ^^
 
-Cette approche est combinée à une passion pour les **robots dessinateurs** (_Drawbot_ pour "Drawing Robot") : ces machines qui réalisent automatiquement des productions visuelles. Il en existent de toutes sortes : traceur suspendu, bras articulé, machine CNC à 3 axes...
+Cette approche est combinée à une passion pour les **robots dessinateurs** (_Drawbots_ pour "Drawing Robots"), ces machines qui réalisent automatiquement des productions visuelles. Il en existent de nombreuses sortes : traceur suspendu, bras articulé, machine CNC à 3 axes...
 
 ### Références
 Il existe à date 3 principaux projets de traceurs suspendus dont la documentation est suffisamment complète pour être reproductible :
