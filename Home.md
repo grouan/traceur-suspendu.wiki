@@ -6,7 +6,7 @@ Il vise à co-créer un outil permettant d'explorer l'infini richesse du **desig
 Cette approche est combinée à une passion pour les **robots dessinateurs** (_Drawbots_ pour "Drawing Robots"), ces machines qui réalisent automatiquement des productions visuelles. Il en existent de nombreuses sortes : traceur suspendu, bras articulé, machine CNC à 3 axes...
 
 ### Références
-Il existe à date 3 principaux projets de traceurs suspendus dont la documentation est suffisamment complète pour être reproductible :
+Il existe à date 3 principaux projets de traceurs suspendus dont la documentation est — à mon sens — suffisamment complète pour être reproductible :
 
 * [Polargraph Drawing Machine](http://www.instructables.com/id/Polargraph-Drawing-Machine/) / Euphy (Édimbourg, Écosse)
 * [Makelangelo](https://www.marginallyclever.com/product/makelangelo-3-2/) / Dan Royer (Vancouver, Canada)
