@@ -1,8 +1,9 @@
 ## // Kezako ?
 Voici, pour vous donner une idée, quelques traceurs supendus en vidéo :
-* https://www.youtube.com/embed/hQ8BQ0GsLiE
-* https://www.youtube.com/watch?v=VufMgHvaoG0
-* https://www.youtube.com/watch?v=2TiCZmJC9aU
+* Drawbot Drawing Samples / daGHIZmo : https://www.youtube.com/embed/hQ8BQ0GsLiE
+* PolargraphSD Spiral Pixels / Sandy Nobles : https://www.youtube.com/embed/7l_S5OiNf9A
+* Robot Art / Harvey Moon : https://www.youtube.com/embed/VufMgHvaoG0
+* Makelangelo Drawing Machine / Dan Royer : https://www.youtube.com/embed/3_Lsz5fBLgw
 
 Le Traceur suspendu est un robot qui dessine (presque) à votre place (un _DrawBot_).<br />
 Il fonctionne à l'aide de 2 moteurs pas-à-pas reliés en triangulation avec un outil scripteur (un bloc-stylo quoi...) qui, en faisant évoluer la longueur des câbles qui les relient, permet de tracer sur une feuille.<br />
