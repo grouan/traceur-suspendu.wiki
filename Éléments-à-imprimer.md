@@ -15,3 +15,5 @@ Les pièces que j'ai imprimées sont toutes issues du projet de <a href="https:/
 * Éléments de fixation des moteurs sur une planche
 * Pignons adaptés pour corde à billes
 * Support pour les contre-poids (de type piles)
+
+Pour la Bretagne, vous trouverez la [liste des FabLabs](http://bit.ly/MapLabsBZH_PleinEcran) ici ☕️ 
