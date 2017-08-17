@@ -11,13 +11,13 @@ Les fichiers sont compatibles Mac OSX, Windows et Linux.
 Contenu de l'archive :
 
 * Sources Arduino :
-  * Librairies
+  * Librairies : AccelStepper + Adafruit_MotorShield + AFMotor + UTFT + UTouch
   * Polargraph_server_a1
   * Polargraph_server_polarshield
 * Sources Processing : 
-  * Librairies
+  * Librairies : ControlP5 + DieWald_CV_kit + Geomerative
   * PolargraphController
-* Controller : Logiciel pour
+* Controller : Logiciel complet pour...
   * Linux 32 bits
   * Linux 64 bits
   * Mac OSX
