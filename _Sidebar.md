@@ -1,5 +1,6 @@
 ### —| AVANT-PROJET |—
-* [Présentation](/grouan/traceur-suspendu/wiki/)<br />
+* [Accueil](/grouan/traceur-suspendu/wiki/)<br />
+* [Préentation](/grouan/traceur-suspendu/wiki/Présentation)<br />
 * [Historique](/grouan/traceur-suspendu/wiki/Historique)
 
 ### —| PRÉ-REQUIS |—
