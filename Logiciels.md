@@ -1,6 +1,7 @@
-Logiciels requis
+## Arduino IDE
+Téléchargez & installez le logiciel Arduino IDE : https://www.arduino.cc/en/Main/Software
 
-Installer :
+## Processing 2.2.1
+Téléchargez & installez le logiciel Processing IDE 2.2.1 : https://processing.org/download/
 
-* Arduino
-* Processing
+⚠️ Si vous installez la dernière version de Processing, cela ne fonctionnera pas !
