@@ -12,6 +12,9 @@ Il existe à date 3 principaux projets de traceurs suspendus dont la documentati
 * [Makelangelo](https://www.marginallyclever.com/product/makelangelo-3-2/) / Dan Royer (Vancouver, Canada)
 * [Tipibot](http://www.instructables.com/id/TIPIBOT-Le-Robot-Qui-Dessine/) / Collectif IDLV (Rennes, France)
 
-Nous avons choisi de baser notre projet sur la documentation d'Euphy.
+Bien que ces 3 projets sont d'un intérêt majeur, nous avons choisi de nous baser sur la documentation d'Euphy.
 
 ### Construire & utiliser votre Polargraph
+Ce wiki a pour vocation de vous accompagner à réaliser et à utiliser de manière optimale le traceur-suspendu.
+
+Pour vous orienter, utilisez le menu à droite ➡️ 
