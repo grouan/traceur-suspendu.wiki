@@ -13,7 +13,7 @@ Pas de question à se poser : toutes les librairies sont incluses dans l'archive
 * UTFT
 * UTouch
 
-⚠️ Le Motor Shield 1ère génération (de type v.1), avec 3 gros L293D apparents, fonctionne avec la librairie Adafruit https://github.com/adafruit/Adafruit-Motor-Shield-library
+⚠️ Le Motor Shield 1ère génération (avec 3 gros L293D apparents) fonctionne avec la [librairie Adafruit Motor Shield v.1](https://github.com/adafruit/Adafruit-Motor-Shield-library)
 
 ### Comment les installer
 1. Lancez le logiciel Arduino (IDE)
