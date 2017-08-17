@@ -1,10 +1,10 @@
-*** ===/ PRÉ-REQUIS \===
-Matériels<br />
-Logiciels<br />
-Éléments à imprimer
+### ===/ PRÉ-REQUIS \===
+* Matériels<br />
+* Logiciels<br />
+* Éléments à imprimer
 
-*** ===/ LE POLARGRAPH \===
-Librairies<br />
-Firmware<br />
-Software
+### ===/ LE POLARGRAPH \===
+* Librairies<br />
+* Firmware<br />
+* Software
 
