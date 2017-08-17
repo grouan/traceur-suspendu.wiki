@@ -1,4 +1,6 @@
-* [Présentation](/grouan/traceur-suspendu/wiki/)
+### —| AVANT-PROJET |-
+* [Présentation](/grouan/traceur-suspendu/wiki/)<br />
+* [Historique](/grouan/traceur-suspendu/wiki/Historique)
 
 ### —| PRÉ-REQUIS |—
 * [Matériels](/grouan/traceur-suspendu/wiki/Matériels)<br />
@@ -6,6 +8,7 @@
 * [Éléments à imprimer](/grouan/traceur-suspendu/wiki/Éléments-à-imprimer)
 
 ### —| LE POLARGRAPH |—
+* [Hardware](/grouan/traceur-suspendu/wiki/Hardware)<br />
 * [Librairies](/grouan/traceur-suspendu/wiki/Librairies)<br />
 * [Firmware](/grouan/traceur-suspendu/wiki/Firmware)<br />
 * [Software](/grouan/traceur-suspendu/wiki/Software)
