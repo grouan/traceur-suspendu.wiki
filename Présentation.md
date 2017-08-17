@@ -11,10 +11,10 @@ Le dispositif se tient verticalement et peut varier en dimensions : de la planch
 
 ## // Terminologie
 
-* Drawbot = _Drawing Robot_ = Robot dessinateur
+* **Drawbot** = _Drawing Robot_ = Robot dessinateur
 * **CNC Plotter** = Machine à commande numérique (_Computer Numerical Control_), c'est-à-dire une machine pilotée à l'aide d'un ordinateur
-* V-Plotter = Vertical Plotter = Machine à commande numérique verticale (par opposition aux CNC Plotter qui fonctionnent sur 2 axes X Y horizontaux et un axe Z vertical)
-* Polargraphe = je n'ai pas su faire le rapprochement avec les graphiques polaires ou les coordonnées polaires (qui impliquent des angles et des distances), mais si vous avez plus d'infos, nous sommes preneurs 😄 Pour nous, c'est une histoire d'hypothénuse...
+* **V-Plotter** = Vertical Plotter = Machine à commande numérique verticale (par opposition aux CNC Plotter qui fonctionnent sur 2 axes X Y horizontaux et un axe Z vertical)
+* **Polargraphe** = je n'ai pas su faire le rapprochement avec les graphiques polaires ou les coordonnées polaires (qui impliquent des angles et des distances), mais si vous avez plus d'infos, nous sommes preneurs 😄 Pour nous, c'est une histoire d'hypothénuse...
 
 
 ## // Références
