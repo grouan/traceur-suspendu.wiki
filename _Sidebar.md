@@ -1,4 +1,4 @@
-### —| AVANT-PROJET |– 
+### —| AVANT-PROJET |—
 * [Présentation](/grouan/traceur-suspendu/wiki/)<br />
 * [Historique](/grouan/traceur-suspendu/wiki/Historique)
 
