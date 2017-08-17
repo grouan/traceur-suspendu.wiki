@@ -6,7 +6,8 @@
 ### —| PRÉ-REQUIS |—
 * [Matériels](/grouan/traceur-suspendu/wiki/Matériels)<br />
 * [Logiciels](/grouan/traceur-suspendu/wiki/Logiciels)<br />
-* [Éléments à imprimer](/grouan/traceur-suspendu/wiki/Éléments-à-imprimer)
+* [Éléments à imprimer](/grouan/traceur-suspendu/wiki/Éléments-à-imprimer)<br />
+* [Sources à télécharger](https://github.com/euphy/polargraphcontroller/releases/)
 
 ### —| LE POLARGRAPH |—
 * [Hardware](/grouan/traceur-suspendu/wiki/Hardware)<br />
