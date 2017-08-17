@@ -11,8 +11,8 @@ Les fichiers sont compatibles Mac OSX, Windows et Linux.
 Contenu de l'archive :
 
 * Sources Arduino :
-`* Librairies`
-`* Polargraph_server_a1`
+ * Librairies
+ * Polargraph_server_a1
 `* Polargraph_server_polarshield`
 * Sources Processing : 
 `* Librairies`
